@@ -2627,6 +2627,7 @@
         "1102568728917667840",
         "1103404363861684236",
         "1105300501954879488",
+        "1113201302425808896",
         "1115685958328799232",
         "111871923",
         "1126536796760891393",
@@ -5167,6 +5168,7 @@
         "1633478115019071491",
         "1642967117585686528",
         "1645835258376650752",
+        "1654607634643787776",
         "1669695526973894660",
         "1671448354017128448",
         "1674527028467335169",
@@ -5190,6 +5192,7 @@
         "1735693103107858432",
         "17468569",
         "1750111644326207488",
+        "1760646500021915648",
         "1764725210761031681",
         "1766224264103952384",
         "1767086367308173312",
@@ -6759,6 +6762,7 @@
         "1227645019714129921",
         "1227954265185931265",
         "1228611590255042560",
+        "1228702368251830273",
         "1230047344365899776",
         "1230519688934887424",
         "1231198732307378176",
@@ -8295,6 +8299,7 @@
         "1569463953608298496",
         "1569726462210752512",
         "1569861626",
+        "1569944243501936640",
         "1569980592481079296",
         "1570016259684589574",
         "1570453227069444098",
@@ -9145,6 +9150,7 @@
         "1739599759697133568",
         "1739697670149537792",
         "1739756209706614784",
+        "1740009870101975041",
         "1740205511885127680",
         "1741079168048046080",
         "1741209294945636352",
@@ -12813,1456 +12819,6 @@
       "pending": [
         {
           "author": {
-            "name": "@100XInsight followed @noslawextratost",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Human bein",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "1976066432963313664"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1987989554591084545/_0i6xopX_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440734+00:00",
-          "title": "Cam Quilici (@noslawextratost)",
-          "url": "https://x.com/noslawextratost"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @frontrunvc",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Find Startups First",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2007213601216712704"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2117104245363142656/eb1KSp7A_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440736+00:00",
-          "title": "frontrun (@frontrunvc)",
-          "url": "https://x.com/frontrunvc"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @jacobhirshman",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Co-Founder & Chairman @EreborBank",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2008232903092965376"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2122876424197390338/7R54JeiZ_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440738+00:00",
-          "title": "Jacob Hirshman (@jacobhirshman)",
-          "url": "https://x.com/jacobhirshman"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @ComputeDesk",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Capital Markets Infrastructure for Compute Traders",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2016917673066508288"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2092621600075984896/mrSe0FUp_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440740+00:00",
-          "title": "Compute Desk (@ComputeDesk)",
-          "url": "https://x.com/ComputeDesk"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @sterley_bird",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "covering liquid digital assets at DCG\n\nall views are my own opinions and NFA",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2054959652324970496"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2082195811434110976/VqyVb27-_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440743+00:00",
-          "title": "Luke (@sterley_bird)",
-          "url": "https://x.com/sterley_bird"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @QbitDotOrg",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Post-quantum peer to peer digital value",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2061809751411855360"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2061815738319392768/tKazh48G_normal.png"
-          },
-          "timestamp": "2026-12-01T14:17:17.440745+00:00",
-          "title": "Qbit (@QbitDotOrg)",
-          "url": "https://x.com/QbitDotOrg"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @0xLisaaaaa",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Impossible\nI'm possible",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2070699056725401600"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2109521927765454848/GsSBIkPF_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440748+00:00",
-          "title": "Lisa (@0xLisaaaaa)",
-          "url": "https://x.com/0xLisaaaaa"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @Loydethecreator",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Building @thehivedesk in public.\n\nRule-first trading desk: signals, scans, AI agents.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2077237267593388032"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2099504875721936896/j3po3_Wn_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440750+00:00",
-          "title": "Loyde | Hivedesk (@Loydethecreator)",
-          "url": "https://x.com/Loydethecreator"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @LucidComputing",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Our research develops verification of superintelligence, addressing misuse and catastrophic risk. We are hiring.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2079611685477003264"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125543523453739008/4Sw8X2iA_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440752+00:00",
-          "title": "Lucid Computing (@LucidComputing)",
-          "url": "https://x.com/LucidComputing"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @PaulKlayVC",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "22 | Venture Partner @BeginVC | Leading AI for @Marshmello, @Usykaa, @RealChefRush, @MrFreeman0",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2081374730418794496"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2090132294816161792/gltYcbvW_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440755+00:00",
-          "title": "Paul Klay (@PaulKlayVC)",
-          "url": "https://x.com/PaulKlayVC"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @hashlynet",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Proof-of-work projects and the pools mining them. Hashrate, pools and the Radar.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2097799052440027145"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2097811598920364041/Cgr03067_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440757+00:00",
-          "title": "Hashly (@hashlynet)",
-          "url": "https://x.com/hashlynet"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @qlyphsxyz",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Private by default. Public by choice.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2101059107461713920"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125748216335388672/gaIXV4Wk_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440761+00:00",
-          "title": "Qlyphs (@qlyphsxyz)",
-          "url": "https://x.com/qlyphsxyz"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @thehivedesk",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "AI trading floor on OKX.\n\nFour agents. They plan. You place the order.\n\nNo exchange keys.\n\nBuilt by @Loydethecreator & @blueomegadawn\n\nPowered by @OKX Agents",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2112069488934027264"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2112070130985529344/EF1T4g6S_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440763+00:00",
-          "title": "Hive Desk (@thehivedesk)",
-          "url": "https://x.com/thehivedesk"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @Sanakhan5k",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "folllow me I will give back",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2112775047526088704"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2112776272615284738/xDb_Oo9Q_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440766+00:00",
-          "title": "Sana Khan (@Sanakhan5k)",
-          "url": "https://x.com/Sanakhan5k"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @havertzdawnbtc",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Trading is about long-term consistency, not short-term success.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2112820234591825920"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2112857007934107648/7EWaj508_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440768+00:00",
-          "title": "Havertz Dawn (@havertzdawnbtc)",
-          "url": "https://x.com/havertzdawnbtc"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @MasayuKana20",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Perlakuan kesedihan dengan Lembut",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2115289304088092674"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2115291981882802176/_UJI9do4_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440770+00:00",
-          "title": "Masayu Kana (@MasayuKana20)",
-          "url": "https://x.com/MasayuKana20"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @astatinecore",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "we mine, we prove the hashes.\n\n@injective \ud83e\udd77\u26cf\ufe0f",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2115536735471886336"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2115539863780900864/SZp5bB1s_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440773+00:00",
-          "title": "Astatine (@astatinecore)",
-          "url": "https://x.com/astatinecore"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @silas_eigen",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "NEB (Neural Engine Byte)",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2116095357075488770"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2116101965654437888/lxLvJ_NE_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440775+00:00",
-          "title": "silas eigen (@silas_eigen)",
-          "url": "https://x.com/silas_eigen"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @pots_money",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "POTS Money is a modular decentralized finance protocol built on algorithmic stablecoins\u2026",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2117054143260971008"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125904250983063552/5MWRp2Y3_normal.png"
-          },
-          "timestamp": "2026-12-01T14:17:17.440777+00:00",
-          "title": "IBS (@pots_money)",
-          "url": "https://x.com/pots_money"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @AcruxComputer",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "No one gets the last look.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2122258482347053056"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2122259971178205184/L_xHIEkP_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440779+00:00",
-          "title": "Acrux (@AcruxComputer)",
-          "url": "https://x.com/AcruxComputer"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @pearlydotfun",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Mint, trade and launch PRC-20 tokens on Pearl. Wallet, swap and market in one place.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2122958667045584896"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125105566854819840/CRBHb4RO_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440781+00:00",
-          "title": "Pearly (@pearlydotfun)",
-          "url": "https://x.com/pearlydotfun"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @wugeren918",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "\u4e13\u6ce8\u9884\u6d4b\u5e02\u573aAI\u5957\u5229\u7814\u7a76\uff0c\u5206\u4eabArbPolymarket\u5957\u5229\u5de5\u5177\u3002\n\u672c\u91d1\u968f\u65f6\u53d6\u7528\u96f6\u624b\u7eed\u8d39\uff1b\u4e0d\u6388\u6743\u3001\u4e0d\u94fe\u63a5\u94b1\u5305\uff1b\u6536\u76ca\u81ea\u52a8\u7ed3\u7b97\u5230\u94b1\u5305\uff1bAI\u7b97\u529b\u8017\u5c3d\u672c\u91d1\u81ea\u52a8\u9000\u56de\uff1b\u65e5\u6536\u76ca0.9%-3.12%\n\u53c2\u4e0e\u4ecb\u7ecd\uff1ahttps://t.co/r0kxvXIv9u\n\u6b22\u8fce\u54a8\u8be2",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2123064530079232000"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2123068181095006208/Z8Ck_2uO_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440784+00:00",
-          "title": "\u5c0f\u5deb\u804a\u9884\u6d4b\u5957\u5229 (@wugeren918)",
-          "url": "https://x.com/wugeren918"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @computemarket_",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Observe the price of interruptible, on-demand, reserved compute (alpha).\n\nStay tuned for our beta which will have more.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2123492696585113600"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125184537995173888/hMtR6Hq9_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440786+00:00",
-          "title": "ComputeMarket (@computemarket_)",
-          "url": "https://x.com/computemarket_"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @tokarev_d",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Founder at @BronWallet, Founder and ex-CEO @CopperHQ | Solving problems in the Digital Asset space since 2017",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "228757138"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1983212461185548288/7_bmtLbs_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440788+00:00",
-          "title": "Dmitry Tokarev (@tokarev_d)",
-          "url": "https://x.com/tokarev_d"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @tkhoury",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Partner @FactionVC. Advisor @LightspeedVP. Views are my own and posts never investment advice.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2548154928"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1747743378895523840/uOFRzr4b_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440790+00:00",
-          "title": "Tim Khoury (@tkhoury)",
-          "url": "https://x.com/tkhoury"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @otterpal24",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Believer in the decentralized cloud",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2658444312"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1755100649514270720/k9xgw58y_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440793+00:00",
-          "title": "Otter (@otterpal24)",
-          "url": "https://x.com/otterpal24"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @DCGco",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "We build, buy, and invest in blockchain companies. Parent of @Grayscale @FortitudeCrypto @FoundryServices @LunoGlobal @YumaGroup\n\nhttps://t.co/qF1rEb97a8",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2803852087"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1644400281004769281/Io9TYhHZ_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440796+00:00",
-          "title": "DCG (@DCGco)",
-          "url": "https://x.com/DCGco"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @sunilmehta_si",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Founding DevOps/MLOps lead at 2 startups\u00b7 AI agent security, DevSecOps, LLMOps, AI infra \u00b7 Kubernetes, GPUs, SRE, MCP, Cloud \u00b7 9.5+ yrs \u00b7 \nBuilding https://t.co/Ju2YEK22oI",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2943818723"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2106259400730296320/dSA3mmrA_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440799+00:00",
-          "title": "Sunil Mehta (@sunilmehta_si)",
-          "url": "https://x.com/sunilmehta_si"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @0xlingchain",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "On-chain analyst. MEV watcher. L2 believer. DYOR\n\nCo-host @Stillearlypod",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "306611547"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1989423041026072576/kvW8Vjcb_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440801+00:00",
-          "title": "Ling Chang (@0xlingchain)",
-          "url": "https://x.com/0xlingchain"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @gtupak",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "CTO @routemesh & @computemarket_ | \ud83e\udd16\u26a1\ufe0fSelf-hosting and local AI enjoyer",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "313654251"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2067291726079815680/Bi5B9PKj_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440803+00:00",
-          "title": "Gabriel (@gtupak)",
-          "url": "https://x.com/gtupak"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @business",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "The first word in business news | Watch Live: https://t.co/nHEpHOzHqv | Newsletters: https://t.co/nWaCxHSKuU | Podcasts: https://t.co/096e9xMbPz",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "34713362"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1631723279676317709/-fjgaR2p_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440805+00:00",
-          "title": "Bloomberg (@business)",
-          "url": "https://x.com/business"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @qkniep",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Senior Researcher @SolanaFndn (Alpenglow, Constellation, Quantumglow) \u2022 Rustacean \u2022 IBRL \u2022 NFA \u2022 other interests: Cryptography, Privacy, Sustainability",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "365356203"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1866582625546018816/KE9Oa9xj_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440809+00:00",
-          "title": "Quentin Kniep (@qkniep)",
-          "url": "https://x.com/qkniep"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @olegtikhturov",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Partner at @TrueSightVC. Active Angel. Investor in: @wearebondaval, @deel, @joinodf, @artificiallabs, @kota_benefits and more \ud83d\ude80",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "491709951"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1612411186208800768/STOwLVb9_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440812+00:00",
-          "title": "Oleg Tikhturov (@olegtikhturov)",
-          "url": "https://x.com/olegtikhturov"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @AbdelStark",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Director of Research Partnerships & Standards at @LucidComputing. AI Verification | AI Safety | ZK",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "513341499"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2039624584148713472/tuJrkW5N_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440814+00:00",
-          "title": "abdel (@AbdelStark)",
-          "url": "https://x.com/AbdelStark"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @jermywkh",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "investing @yzilabs \nall views and opinions are my own",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "586625547"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1912079324141817856/ebZyXr0__normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440816+00:00",
-          "title": "Jermaine (@jermywkh)",
-          "url": "https://x.com/jermywkh"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @lightspeedvp",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Early believers in what's next.\n\nNot an offer to buy/sell securities or investment advisory services. Disclosures: https://t.co/NqUCVhdnhA",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "59910220"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2127433029106696192/roc4S_lb_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440818+00:00",
-          "title": "Lightspeed (@lightspeedvp)",
-          "url": "https://x.com/lightspeedvp"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @matthieub0",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "CoS @ComputeDesk | ex-VC | @LBS",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "729426473761812484"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2049023060725166080/oYqTqBMs_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440821+00:00",
-          "title": "Matthieu Bouhelier (@matthieub0)",
-          "url": "https://x.com/matthieub0"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @Alvin0617",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Building @CryptoWesearch I @robinhoodeco_zh\nI Crypto \u201817 I AI x Crypto I AI agent I DeFi I Dive into new narratives \ud83d\udc8e \u2699\ufe0f",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "762205930171670528"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1949101146012086272/lxA6QPbF_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440824+00:00",
-          "title": "alvin617.eth \ud83e\udd87\ud83d\udd0a (@Alvin0617)",
-          "url": "https://x.com/Alvin0617"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @Bitwux",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Investor & Researcher\uff5c\u6295\u8d44\uff5c\u7814\u7a76\uff5c\u5e02\u573a\uff5cAI\uff5cCrypto\uff5chttps://t.co/5pqnsZftci \uff5c https://t.co/5SEXYaTHzf\uff5chttps://t.co/R49fVhFDyx\uff5chttps://t.co/z4L7oE7Z5n\n\n\u548c\u540c\u9891\u7684\u4eba\u4ea7\u751f\u6df1\u5ea6\u8fde\u63a5\u3002",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "825183199198212096"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2011998329123770368/u69zr9Dx_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440826+00:00",
-          "title": "BITWU.ETH \ud83d\udd06 (@Bitwux)",
-          "url": "https://x.com/Bitwux"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @KZG6886",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "\u672c\u4eba \uff08\u6296\u97f3\u90a3\u4e2a\uff09\nhttps://t.co/Y8hKFGk3qs \u770b\u671f\u6743\u6570\u636e\nhttps://t.co/sHFWXYF57g \u770b\u673a\u6784etf\u6570\u636e\nhttps://t.co/DFyzjF0YZt \u770b\u5927\u76d8\u4e91\u56fe",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "847155474"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1971892596571353088/MkBXieGQ_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440828+00:00",
-          "title": "KZG \u53e3\u7f69\u54e5 (@KZG6886)",
-          "url": "https://x.com/KZG6886"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @robertjfclarke",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Building @QbitDotOrg and @Satflow",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "8540602"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2092619293473030145/3kwmRe3d_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440831+00:00",
-          "title": "Robert Clarke (@robertjfclarke)",
-          "url": "https://x.com/robertjfclarke"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @Lyangminn",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "\u4ea4\u6613\u7f8e\u6e2f\u3001A\u80a1\u3001Crypto \n\u5b66\u4e60 AI /\u953b\u70bc\u8eab\u4f53\ncooking @TechFlowPost\n\u4e16\u754c\u548c\u5e73\uff01",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "859799418"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1136420498223460352/fN51qpH1_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440833+00:00",
-          "title": "\u6881\u5cb7Liam (@Lyangminn)",
-          "url": "https://x.com/Lyangminn"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @EvgenyGaevoy",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "So Much for Subtlety",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "880405027130617857"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1916816624566558720/-QrpxOLc_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440835+00:00",
-          "title": "wishful_cynic (@EvgenyGaevoy)",
-          "url": "https://x.com/EvgenyGaevoy"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @PassRafael",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Prof@Cornell Tech, Technion-Cornell Jacobs Institute, Technion\nProf@Tel-Aviv University, on leave.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "88827610"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1617104281491980289/oRqgsXf5_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440838+00:00",
-          "title": "Rafael Pass (@PassRafael)",
-          "url": "https://x.com/PassRafael"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @luxor",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "The Full-Stack Compute Company. Mining & AI. Pool | LuxOS | Commander | Hardware | Derivatives | Energy | Firmware | @HashrateIndex",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "889949870487777281"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2008946831271604224/cos-PH_X_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440840+00:00",
-          "title": "Luxor Technology \ud83d\udfe7\u26cf\ufe0f (@luxor)",
-          "url": "https://x.com/luxor"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @NVIDIAAIInfra",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "AI factories for the era of AI reasoning.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "92598387"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1859346502243713026/NzLZW_Ag_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440842+00:00",
-          "title": "NVIDIA AI Infrastructure (@NVIDIAAIInfra)",
-          "url": "https://x.com/NVIDIAAIInfra"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @SiguienteBull",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "No bio provided.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "943825470507929600"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1371920402788855808/g__SlcpD_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440845+00:00",
-          "title": "David (@SiguienteBull)",
-          "url": "https://x.com/SiguienteBull"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @shekar4x",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "openai",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "951631245431074816"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2032298964633137153/GnKee4W7_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440848+00:00",
-          "title": "shekar (@shekar4x)",
-          "url": "https://x.com/shekar4x"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @huobiteren007",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "Crypto\u5e72\u7c89 | GemaFi\u6df1\u5ea6\u7231\u597d\u8005 | Web3.0 \u642c\u7816\u5de5\nCrypto\u662f\u4e00\u573a\u6f2b\u957f\u7684\u6e38\u620f\uff0c\u5982\u679c\u4f60\u60f3\u4e00\u591c\u66b4\u5bcc\uff0c\u4e00\u5b9a\u8981\u68ad\u54c8meme~",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "961155312177831937"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1472769653583847430/tukF3vEe_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440850+00:00",
-          "title": "\u970d\u5e01\u7279\u4eba | Ultiverse\u26a1\ufe0f\ud83d\udc11 (@huobiteren007)",
-          "url": "https://x.com/huobiteren007"
-        },
-        {
-          "author": {
-            "name": "@100XInsight followed @b_highmore",
-            "url": "https://x.com/100XInsight"
-          },
-          "color": 1940464,
-          "description": "No bio provided.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "971881658684248064"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@100XInsight (ID 1718816381427478528)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1954231161057685504/iGEnQwnX_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:17:17.440853+00:00",
-          "title": "Bertie Highmore (@b_highmore)",
-          "url": "https://x.com/b_highmore"
-        },
-        {
-          "author": {
             "name": "@100XInsight followed @qrizwani",
             "url": "https://x.com/100XInsight"
           },
@@ -14289,6 +12845,93 @@
           "timestamp": "2026-12-01T14:17:17.440855+00:00",
           "title": "Qamar Rizwani (@qrizwani)",
           "url": "https://x.com/qrizwani"
+        },
+        {
+          "author": {
+            "name": "@100XInsight followed @airdrop_nanhan",
+            "url": "https://x.com/100XInsight"
+          },
+          "color": 1940464,
+          "description": "\u4f60\u4e0d\u77e5\u9053\u4f60\uff0c\u4f60\u662f\u4f60\uff1b\u4f60\u77e5\u9053\u4f60\uff0c\u4f60\u4e0d\u662f\u4f60\u3002\u4e0d\u6bd4\u8c01\u5feb\u6bd4\u8c01\u575a\u6301\u7684\u4e45\u3002\n\u7535\u62a5\u7fa4\uff1ahttps://t.co/jigyC0jdnd \nbackpack\u5927\u4f7f",
+          "fields": [
+            {
+              "inline": true,
+              "name": "Account ID",
+              "value": "1228702368251830273"
+            },
+            {
+              "inline": true,
+              "name": "Watching",
+              "value": "@100XInsight (ID 1718816381427478528)"
+            }
+          ],
+          "footer": {
+            "text": "Detected by polling; timestamp is detection time, not follow time."
+          },
+          "thumbnail": {
+            "url": "https://pbs.twimg.com/profile_images/1613797356507660288/__IfsbKj_normal.jpg"
+          },
+          "timestamp": "2026-12-02T11:49:08.446265+00:00",
+          "title": "nanhan (@airdrop_nanhan)",
+          "url": "https://x.com/airdrop_nanhan"
+        },
+        {
+          "author": {
+            "name": "@100XInsight followed @Linh19931993",
+            "url": "https://x.com/100XInsight"
+          },
+          "color": 1940464,
+          "description": "NFTs \u2022 JPEGs \u2022 Web3\nCreating, trading & investing in web3 since \nCrypto, Financial markets & AI\nBuilding: https://t.co/5KJRysJgIC\n\n\ud83d\udcec Collabs: DM",
+          "fields": [
+            {
+              "inline": true,
+              "name": "Account ID",
+              "value": "1569944243501936640"
+            },
+            {
+              "inline": true,
+              "name": "Watching",
+              "value": "@100XInsight (ID 1718816381427478528)"
+            }
+          ],
+          "footer": {
+            "text": "Detected by polling; timestamp is detection time, not follow time."
+          },
+          "thumbnail": {
+            "url": "https://pbs.twimg.com/profile_images/2110770727955910656/v_zaUlnu_normal.jpg"
+          },
+          "timestamp": "2026-12-02T11:49:08.446286+00:00",
+          "title": "Be-my-friend (@Linh19931993)",
+          "url": "https://x.com/Linh19931993"
+        },
+        {
+          "author": {
+            "name": "@100XInsight followed @DezXBT",
+            "url": "https://x.com/100XInsight"
+          },
+          "color": 1940464,
+          "description": "Hunting airdrops, mapping alpha.\nEarly is a skill, conviction is the edge.\nNot financial advice just survival instincts. \ud83d\udd25",
+          "fields": [
+            {
+              "inline": true,
+              "name": "Account ID",
+              "value": "1740009870101975041"
+            },
+            {
+              "inline": true,
+              "name": "Watching",
+              "value": "@100XInsight (ID 1718816381427478528)"
+            }
+          ],
+          "footer": {
+            "text": "Detected by polling; timestamp is detection time, not follow time."
+          },
+          "thumbnail": {
+            "url": "https://pbs.twimg.com/profile_images/2068636335536234496/jPiPpBOr_normal.jpg"
+          },
+          "timestamp": "2026-12-02T11:49:08.446292+00:00",
+          "title": "Dez (@DezXBT)",
+          "url": "https://x.com/DezXBT"
         }
       ]
     },
@@ -14468,6 +13111,7 @@
         "112880396",
         "1128914680603402240",
         "1129680728",
+        "1130161200191303681",
         "1130966748382072839",
         "113130846",
         "1131612374136442882",
@@ -14562,6 +13206,7 @@
         "1201157604212236288",
         "1201254007613689857",
         "1202267633049100291",
+        "1202570627451949057",
         "1202976465412919298",
         "1208201412368371713",
         "1208541255770263554",
@@ -14762,6 +13407,7 @@
         "1331987661662392320",
         "1332033418088099843",
         "1332360417125883907",
+        "1333179142288723970",
         "13334762",
         "1334248829151928320",
         "133438008",
@@ -15001,6 +13647,7 @@
         "1428909246",
         "1429132199240994818",
         "1429192255277989892",
+        "1429674146556899330",
         "14299295",
         "1430510518985494532",
         "1430851396639760387",
@@ -15059,6 +13706,7 @@
         "1444011503275810822",
         "14446695",
         "14447013",
+        "1444727173944786945",
         "1445070660062089219",
         "1445505427114913793",
         "14456589",
@@ -15360,6 +14008,7 @@
         "153196789",
         "1532281329496248321",
         "15324713",
+        "1533395828043403265",
         "1533523365054386176",
         "1535109646234447873",
         "153638621",
@@ -15495,6 +14144,7 @@
         "1593889562635296768",
         "1594083523253612544",
         "1595502771351920640",
+        "1595882957260132360",
         "1596181440",
         "15962190",
         "1597206380284289025",
@@ -15503,6 +14153,7 @@
         "1598253668175847425",
         "1598314551740710912",
         "1598444521918021632",
+        "1598466103533096961",
         "1598884914",
         "1599587232175849472",
         "1599837679138504704",
@@ -15790,6 +14441,7 @@
         "17351167",
         "17356884",
         "1736066640209420288",
+        "1736846242766852096",
         "173715519",
         "1737912356615938048",
         "1739665350827065344",
@@ -16393,6 +15045,7 @@
         "1922396702675501057",
         "1922555513478512640",
         "1922667918275518464",
+        "1922932429620387840",
         "1923005912857337856",
         "1923029927265198080",
         "1923032336125587456",
@@ -16868,6 +15521,7 @@
         "2022271245740281858",
         "2022372109180088320",
         "2022461795810803712",
+        "2022477084858130432",
         "2022560081154596864",
         "2022831083373617152",
         "2022854193435017216",
@@ -16941,6 +15595,7 @@
         "2036213227793858560",
         "2036388583599382530",
         "2036516390849617926",
+        "2036839146174418945",
         "2036939406926553088",
         "2036952589858717696",
         "2036994046661713925",
@@ -17004,6 +15659,7 @@
         "2047025484437819392",
         "2047083153089523712",
         "2047391418621009920",
+        "2047830175627247616",
         "20479140",
         "2048041897575505920",
         "2048097880880349184",
@@ -17162,6 +15818,7 @@
         "2081225167984795648",
         "20812749",
         "2081354789061857280",
+        "2081374730418794496",
         "2081473393866788864",
         "2081822740156133376",
         "2081925957967921152",
@@ -17292,6 +15949,7 @@
         "2109044767371698176",
         "2109077393113554944",
         "2109310054667264001",
+        "2109460807717183488",
         "2109600392203960320",
         "2109767450229198848",
         "2110029430227718144",
@@ -17318,10 +15976,12 @@
         "2121127599963602944",
         "2122371584887296000",
         "2122442259299717120",
+        "2122685270692622336",
         "21242535",
         "2124539844168658944",
         "2124690438162358272",
         "2125815085415444480",
+        "2126256977529667584",
         "2127237138718638080",
         "21306324",
         "21323268",
@@ -18079,6 +16739,7 @@
         "767119245851459584",
         "76766018",
         "770254611475271681",
+        "77468384",
         "775808613629558785",
         "7773582",
         "777685806437785601",
@@ -18402,16 +17063,16 @@
       "pending": [
         {
           "author": {
-            "name": "@paigubobi followed @Isalmwp",
+            "name": "@paigubobi followed @mylesdaughtry",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "\u5173\u6ce8\u4e2d\u56fd\u5b98\u5458\u52a8\u6001\uff0c\u548c\u5927\u5bb6\u8ba8\u8bba\u5b98\u573a\u7070\u8272\u5730\u5e26\u3002\u6b22\u8fce\u5927\u5bb6\u6765\u7206\u6599\u3002",
+          "description": "system artist studying the distribution of value* // onchain experiments @cncptlprspctv // 2016-2026",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2043661402225704960"
+              "value": "1429674146556899330"
             },
             {
               "inline": true,
@@ -18423,24 +17084,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2043662166071427073/7nPX6x2g_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2116180575354867713/2W7LW_10_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608673+00:00",
-          "title": "Isa (@Isalmwp)",
-          "url": "https://x.com/Isalmwp"
+          "timestamp": "2026-12-02T11:51:05.100639+00:00",
+          "title": "Myles Daughtry (@mylesdaughtry)",
+          "url": "https://x.com/mylesdaughtry"
         },
         {
           "author": {
-            "name": "@paigubobi followed @enterbunker",
+            "name": "@paigubobi followed @tidocarriero",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Members-only compute cluster.",
+          "description": "building at @SpaceXAI alum: @cursor_ai, @segment, @dropbox, @facebook",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2051445069283262464"
+              "value": "1444727173944786945"
             },
             {
               "inline": true,
@@ -18452,24 +17113,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2078082640410783744/88APzw6k_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/1484910761583341568/mwvIjO6h_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608678+00:00",
-          "title": "Bunker (@enterbunker)",
-          "url": "https://x.com/enterbunker"
+          "timestamp": "2026-12-02T11:51:05.100642+00:00",
+          "title": "Tido Carriero (@tidocarriero)",
+          "url": "https://x.com/tidocarriero"
         },
         {
           "author": {
-            "name": "@paigubobi followed @GraemeMoore",
+            "name": "@paigubobi followed @labs_compass",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Chief Marketing Officer, @projecteleven | Author, B is for Bitcoin",
+          "description": "Onchain finance for fintech and neobanks. Backed by @a16zfrontier",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "205999553"
+              "value": "1533395828043403265"
             },
             {
               "inline": true,
@@ -18481,24 +17142,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2018377444164526080/CmiKXw44_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2006325812371329024/dQKL1h2Z_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608680+00:00",
-          "title": "Graeme Moore (@GraemeMoore)",
-          "url": "https://x.com/GraemeMoore"
+          "timestamp": "2026-12-02T11:51:05.100646+00:00",
+          "title": "Compass Labs (@labs_compass)",
+          "url": "https://x.com/labs_compass"
         },
         {
           "author": {
-            "name": "@paigubobi followed @cofferproject",
+            "name": "@paigubobi followed @xydotdot",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Fixed yield. Backed by stake. ETH bonds that Ethereum validators sell against their own stake. No oracles, no governance.",
+          "description": "A common man with an uncommon desire to succeed.",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2070391160820883456"
+              "value": "1595882957260132360"
             },
             {
               "inline": true,
@@ -18510,24 +17171,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2107060376537911296/tNBq5Xro_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/1973417011322462208/ykRZU4We_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608683+00:00",
-          "title": "Coffer (@cofferproject)",
-          "url": "https://x.com/cofferproject"
+          "timestamp": "2026-12-02T11:51:05.100650+00:00",
+          "title": "XY (@xydotdot)",
+          "url": "https://x.com/xydotdot"
         },
         {
           "author": {
-            "name": "@paigubobi followed @gondolamarket",
+            "name": "@paigubobi followed @SapioNetwork",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "The same Venice models, cheaper. Idle DIEM, finally earning. Built on @AskVenice.",
+          "description": "If you see this, you're early\nLaunching soon on @Arbitrum",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2074963200018182144"
+              "value": "1598466103533096961"
             },
             {
               "inline": true,
@@ -18539,24 +17200,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2075129650326675457/aYBNodAW_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2046612190560452608/R9e65dcB_normal.png"
           },
-          "timestamp": "2026-12-01T14:20:16.608685+00:00",
-          "title": "Gondola (@gondolamarket)",
-          "url": "https://x.com/gondolamarket"
+          "timestamp": "2026-12-02T11:51:05.100653+00:00",
+          "title": "Sapio (@SapioNetwork)",
+          "url": "https://x.com/SapioNetwork"
         },
         {
           "author": {
-            "name": "@paigubobi followed @epochal",
+            "name": "@paigubobi followed @belfortlabs",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Illuminate the future",
+          "description": "End-to-end encrypted intelligence",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2079450825366368256"
+              "value": "1736846242766852096"
             },
             {
               "inline": true,
@@ -18568,24 +17229,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2119150807451041792/YSohRb_x_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/1970566855560417281/C6xXnYVl_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608688+00:00",
-          "title": "Epochal (@epochal)",
-          "url": "https://x.com/epochal"
+          "timestamp": "2026-12-02T11:51:05.100656+00:00",
+          "title": "Belfort (@belfortlabs)",
+          "url": "https://x.com/belfortlabs"
         },
         {
           "author": {
-            "name": "@paigubobi followed @pcash_protocol",
+            "name": "@paigubobi followed @inkfndhq",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Pcash is private cash",
+          "description": "Independent entity that stewards the Ink Layer-2 and its ecosystem to realize the vision of open, onchain capital markets.",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2090122902695751680"
+              "value": "1922932429620387840"
             },
             {
               "inline": true,
@@ -18597,24 +17258,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2113277470799503360/8J5afdof_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/1933561596300664836/obZnQei4_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608691+00:00",
-          "title": "Pcash Protocol (@pcash_protocol)",
-          "url": "https://x.com/pcash_protocol"
+          "timestamp": "2026-12-02T11:51:05.100660+00:00",
+          "title": "INK FOUNDATION (@inkfndhq)",
+          "url": "https://x.com/inkfndhq"
         },
         {
           "author": {
-            "name": "@paigubobi followed @strikelabsapp",
+            "name": "@paigubobi followed @Sequent_Inc",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "The options venue for the perp economy.\n\nhttps://t.co/ogJLji0ZDR\n\nhttps://t.co/YzRJ5gD08N",
+          "description": "deep verification",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2091267082184986624"
+              "value": "2022477084858130432"
             },
             {
               "inline": true,
@@ -18626,24 +17287,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2113711803205062657/fCTMOtLH_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2123776670670704640/xXj8j8rb_normal.png"
           },
-          "timestamp": "2026-12-01T14:20:16.608693+00:00",
-          "title": "Strike Labs (@strikelabsapp)",
-          "url": "https://x.com/strikelabsapp"
+          "timestamp": "2026-12-02T11:51:05.100663+00:00",
+          "title": "Sequent (@Sequent_Inc)",
+          "url": "https://x.com/Sequent_Inc"
         },
         {
           "author": {
-            "name": "@paigubobi followed @HelloNavra",
+            "name": "@paigubobi followed @rosadeImar",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "The bridge from traditional finance to the onchain economy. Self-custody, vetted venues, real support and an AI agent that works within your rules.",
+          "description": "No bio provided.",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2091784518281900032"
+              "value": "2036839146174418945"
             },
             {
               "inline": true,
@@ -18655,24 +17316,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2107495865224974336/TpnjX-G6_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2099057329807282180/6EFj-zV3_normal.png"
           },
-          "timestamp": "2026-12-01T14:20:16.608695+00:00",
-          "title": "Navra (@HelloNavra)",
-          "url": "https://x.com/HelloNavra"
+          "timestamp": "2026-12-02T11:51:05.100667+00:00",
+          "title": "Rosadelmar (@rosadeImar)",
+          "url": "https://x.com/rosadeImar"
         },
         {
           "author": {
-            "name": "@paigubobi followed @opengameio",
+            "name": "@paigubobi followed @useopeninterest",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Building the most fun place on the internet. Home to the frontier of user-generated games, worlds and communities.",
+          "description": "The market for risk.",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2092661988153262080"
+              "value": "2047830175627247616"
             },
             {
               "inline": true,
@@ -18684,24 +17345,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2123088760024031232/PcB1gyth_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2125335811277103104/2NQP2r_X_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608698+00:00",
-          "title": "OpenGame (@opengameio)",
-          "url": "https://x.com/opengameio"
+          "timestamp": "2026-12-02T11:51:05.100670+00:00",
+          "title": "Open Interest (@useopeninterest)",
+          "url": "https://x.com/useopeninterest"
         },
         {
           "author": {
-            "name": "@paigubobi followed @FirstPersonLabs",
+            "name": "@paigubobi followed @PaulKlayVC",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "A model of you should belong to you.\nBuilding Second: https://t.co/sq9lEW09Ec",
+          "description": "22 | Venture Partner @BeginVC | Leading AI for @Marshmello, @Usykaa, @RealChefRush, @MrFreeman0",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2105862107527041024"
+              "value": "2081374730418794496"
             },
             {
               "inline": true,
@@ -18713,24 +17374,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2122582474119323648/ZbsyEyOX_normal.png"
+            "url": "https://pbs.twimg.com/profile_images/2090132294816161792/gltYcbvW_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608700+00:00",
-          "title": "First Person Labs (@FirstPersonLabs)",
-          "url": "https://x.com/FirstPersonLabs"
+          "timestamp": "2026-12-02T11:51:05.100674+00:00",
+          "title": "Paul Klay (@PaulKlayVC)",
+          "url": "https://x.com/PaulKlayVC"
         },
         {
           "author": {
-            "name": "@paigubobi followed @bigospeedrun",
+            "name": "@paigubobi followed @JoinHARDCORE",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "New records from https://t.co/LlWNOoBKvS \u00b7 Channeling distributed inference effectively\n\nDiscord: https://t.co/iQQZzeNrjj",
+          "description": "Join HARDCORE: https://t.co/8vqGBuqXrT An automated vault that buys far out-of-the-money options and holds them for extreme market moves, up or down. $HARD",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2109310054667264001"
+              "value": "2109460807717183488"
             },
             {
               "inline": true,
@@ -18742,24 +17403,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2109312105816178689/cDobN5l4_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2109463417572450306/Fzz7cSQB_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608702+00:00",
-          "title": "Big O Speedrun (@bigospeedrun)",
-          "url": "https://x.com/bigospeedrun"
+          "timestamp": "2026-12-02T11:51:05.100679+00:00",
+          "title": "HARDCORE (@JoinHARDCORE)",
+          "url": "https://x.com/JoinHARDCORE"
         },
         {
           "author": {
-            "name": "@paigubobi followed @verdictexchange",
+            "name": "@paigubobi followed @pakt_ai",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Trade sports, macro and crypto outcomes.",
+          "description": "Build, launch and run agents that manage your finances on full auto, while unbreakable guardrails enforce your limits on every action. Built by @build_on_bob",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2109767450229198848"
+              "value": "2122685270692622336"
             },
             {
               "inline": true,
@@ -18771,24 +17432,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2110067545176764416/rHCcDJJx_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2122691870769692672/ChT17iEu_normal.png"
           },
-          "timestamp": "2026-12-01T14:20:16.608706+00:00",
-          "title": "Verdict (@verdictexchange)",
-          "url": "https://x.com/verdictexchange"
+          "timestamp": "2026-12-02T11:51:05.100687+00:00",
+          "title": "Pakt (@pakt_ai)",
+          "url": "https://x.com/pakt_ai"
         },
         {
           "author": {
-            "name": "@paigubobi followed @Derstar_options",
+            "name": "@paigubobi followed @pegisium",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Decentralized exchange for onchain options",
+          "description": "The ve(3,3) exchange of Elysium, built on Uniswap v4 hooks. Every pool prices its fee from Kinetiq's rate and HyperCore's book. Arbitrage stops being free.",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2110840573808582656"
+              "value": "2126256977529667584"
             },
             {
               "inline": true,
@@ -18800,24 +17461,24 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2111795647993040896/wA-TiTId_normal.jpg"
+            "url": "https://pbs.twimg.com/profile_images/2126257244497227776/9CCTLwEX_normal.jpg"
           },
-          "timestamp": "2026-12-01T14:20:16.608708+00:00",
-          "title": "Derstar (@Derstar_options)",
-          "url": "https://x.com/Derstar_options"
+          "timestamp": "2026-12-02T11:51:05.100694+00:00",
+          "title": "Pegisium (3,3) (@pegisium)",
+          "url": "https://x.com/pegisium"
         },
         {
           "author": {
-            "name": "@paigubobi followed @AttaCompute",
+            "name": "@paigubobi followed @laurensdp",
             "url": "https://x.com/paigubobi"
           },
           "color": 1940464,
-          "description": "Leaf by leaf. Token by token.\nInference on AntSeed.",
+          "description": "end-to-end encrypted intelligence @belfortlabs \ud83e\udd16",
           "fields": [
             {
               "inline": true,
               "name": "Account ID",
-              "value": "2110880479410896897"
+              "value": "77468384"
             },
             {
               "inline": true,
@@ -18829,939 +17490,11 @@
             "text": "Detected by polling; timestamp is detection time, not follow time."
           },
           "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2110887983633031168/QXAIjSsp_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608711+00:00",
-          "title": "attacompute.ai (@AttaCompute)",
-          "url": "https://x.com/AttaCompute"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @silas_eigen",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "NEB (Neural Engine Byte)",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2116095357075488770"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2116101965654437888/lxLvJ_NE_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608714+00:00",
-          "title": "silas eigen (@silas_eigen)",
-          "url": "https://x.com/silas_eigen"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @OffworldPrivacy",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Building private DeFi with shielded Zcash",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2120296444661760001"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2120311782321348608/MmTWOwiM_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608716+00:00",
-          "title": "Offworld Privacy (@OffworldPrivacy)",
-          "url": "https://x.com/OffworldPrivacy"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @giftedstock",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Easiest way to distribute onchain equities on @base\n\nBase Builder Quest winner!\n\nBuilt by @alitiknazoglu",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2121127599963602944"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2121129473550712832/b_eZYoXj_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608719+00:00",
-          "title": "Gifted Stock (@giftedstock)",
-          "url": "https://x.com/giftedstock"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @buzzchain_io",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "A pseudochain driven by real-world events.\nProof of Engagement, powered by @X data. Anchored on @ethereum.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2122371584887296000"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2122371943101845504/5BLvY39F_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608722+00:00",
-          "title": "Buzzchain (@buzzchain_io)",
-          "url": "https://x.com/buzzchain_io"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @supermassivedex",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "The center of every market on Solana. Launching 2027.\n\nbuilt by @temporal_xyz",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2122442259299717120"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2122443613812531200/M9MXQJLf_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608724+00:00",
-          "title": "supermassive (@supermassivedex)",
-          "url": "https://x.com/supermassivedex"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @normal_labs",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Nothing normal about it. Full-stack product studio for brands that want to stand out. Opening 12.2026.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2124539844168658944"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2124853874871672833/2TiYNH07_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608726+00:00",
-          "title": "Normal Labs (@normal_labs)",
-          "url": "https://x.com/normal_labs"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @d1_exchange",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Onchain Derivative Exchange \n\nOnchain Options and Structured Product\n\nIncubated by @o1_exchange backed by @a16z @cbventures @alliance",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2124690438162358272"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2124693568467984384/So887kiQ_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608729+00:00",
-          "title": "d1.exchange (@d1_exchange)",
-          "url": "https://x.com/d1_exchange"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @Dextrspace",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "The GPU cloud your agent can pay. Images, video, uncensored AI & GPUs by the second. No keys, no card. 5 free credits \u2193",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2125815085415444480"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2125825176554315776/D6uNFoT-_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608731+00:00",
-          "title": "Dextr (@Dextrspace)",
-          "url": "https://x.com/Dextrspace"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @LeanClient",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Open-source Solana client written in Lean 4",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2127237138718638080"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2127237374346244097/Lh4Eg0sX_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608734+00:00",
-          "title": "Lean Client (@LeanClient)",
-          "url": "https://x.com/LeanClient"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @dntse",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Professor at Stanford University (https://t.co/LJLXu7aKyi, https://t.co/lwU5yWvC6W) Co-founder of  Babylon protocol, Information theorist.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2162542329"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/378800000684826270/47dedd9b389a42db6f186b50df2c652a_normal.jpeg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608737+00:00",
-          "title": "David Tse (@dntse)",
-          "url": "https://x.com/dntse"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @Barthazian",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "A retarded web3 shaman exploring the unkown of digital and analogous mind\nIf you see something and think \"this is so dum who tf buys this, that's me buying it\ud83e\udd1d",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "218400079"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1597801266205593600/efzgy1c2_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608740+00:00",
-          "title": "barthazian.eth \u5df4\u7279 (@Barthazian)",
-          "url": "https://x.com/Barthazian"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @RNR_0",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Equities, Options/Vol. Crypto/Digital Assets\n \nBlog/Discord: https://t.co/bQOgyIBcOz",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2199605117"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2086791545135439872/aCXfI_Ps_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608742+00:00",
-          "title": "Romano (@RNR_0)",
-          "url": "https://x.com/RNR_0"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @noahmiller",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "marketing @outflueagcy + \ud83c\udfc7\ud83c\udffb | follows \u2260 endorsements, nfa |",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2298174714"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1990655336169013248/4T5P_gGO_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608745+00:00",
-          "title": "Noah Miller (@noahmiller)",
-          "url": "https://x.com/noahmiller"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @mustafasuleyman",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "CEO, @MicrosoftAI | Author: The Coming Wave | Past: Co-founder, @InflectionAI & @GoogleDeepMind",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2314443930"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1927407622602276864/c_5uOZij_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608747+00:00",
-          "title": "Mustafa Suleyman (@mustafasuleyman)",
-          "url": "https://x.com/mustafasuleyman"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @WilsonCusack",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Workin, on Base",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "248459532"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1736440090795163648/5B8OVg6X_normal.png"
-          },
-          "timestamp": "2026-12-01T14:20:16.608750+00:00",
-          "title": "wilson.base.eth (@WilsonCusack)",
-          "url": "https://x.com/WilsonCusack"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @Forge_pulse",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Alpha | Future Tech Scout | Cutting through the noise",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "2605752320"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1909587809956249600/JQ_rkqZK_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608752+00:00",
-          "title": "Forge (@Forge_pulse)",
-          "url": "https://x.com/Forge_pulse"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @armaniferrante",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Founder, CEO @Backpack @MadLads @anchorlang. \n\nJobs: https://t.co/D6Fs0yprr1\nExchange: https://t.co/GdGbaa0D2n\nApp: https://t.co/UR4AAqAO25",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "276810355"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2063909240755159040/tDvFMTN-_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608755+00:00",
-          "title": "Armani Ferrante (@armaniferrante)",
-          "url": "https://x.com/armaniferrante"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @OfficialLoganK",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Member of technical staff, working on Gemini, @GoogleAIStudio, the Gemini API, & Kaggle. My views!",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "284333988"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608759+00:00",
-          "title": "Logan Kilpatrick (@OfficialLoganK)",
-          "url": "https://x.com/OfficialLoganK"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @RockstarGames",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "The official home of Rockstar Games on X",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "29758446"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2067600885417488384/FFmuUM_W_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608762+00:00",
-          "title": "Rockstar Games (@RockstarGames)",
-          "url": "https://x.com/RockstarGames"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @alexeiZamyatin",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Founder @build_on_bob & @pakt_ai. Prev. CS PhD @imperialcollege\nSafe agentic finance arc",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "3302277514"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2017920657879625728/l7x5EL67_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608765+00:00",
-          "title": "alexei (@alexeiZamyatin)",
-          "url": "https://x.com/alexeiZamyatin"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @JamesZmSun",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "browsers & browser use for Codex & ChatGPT @openai \n\nprev: @thirdweb, @papercheckout, @Twitch, YC S16",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "375512760"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1565470294625566720/STSzQ2m1_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608768+00:00",
-          "title": "James Sun (@JamesZmSun)",
-          "url": "https://x.com/JamesZmSun"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @celestineia",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "logic will break your heart ~",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "39421915"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2112464899506851840/QDwtAF7O_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608770+00:00",
-          "title": "celestineia (@celestineia)",
-          "url": "https://x.com/celestineia"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @ryanzarick",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Co-Founder and CTO @LayerZero_Labs",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "519243392"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1819029118383538176/zQTZMzsR_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608772+00:00",
-          "title": "raz (@ryanzarick)",
-          "url": "https://x.com/ryanzarick"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @annanay",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Founder and CEO @QFEX",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "757884466870284288"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1473414567531274252/LBU9RDLG_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608775+00:00",
-          "title": "ak0 (@annanay)",
-          "url": "https://x.com/annanay"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @jakeottiger",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "OpenWorks @openai",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "780600611628646400"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1962717792966266880/Vf5n_ZUp_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608777+00:00",
-          "title": "jake \ud83d\uddfa\ufe0f (@jakeottiger)",
-          "url": "https://x.com/jakeottiger"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @BittexXBT",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "missed BTC at $36 | LTF gambler | Advisor @risextrade\n\n20% points boost access :",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "791752297353191424"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2127657645351849985/8UGDf429_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608780+00:00",
-          "title": "Bittex (@BittexXBT)",
-          "url": "https://x.com/BittexXBT"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @DonAlt",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "878219545785372673"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1805463878471417857/hXKyF93b_normal.png"
-          },
-          "timestamp": "2026-12-01T14:20:16.608782+00:00",
-          "title": "DonAlt (@DonAlt)",
-          "url": "https://x.com/DonAlt"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @BillAckman",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "CEO Pershing Square, Co-trustee @PershingSqFdn",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "880412538625810432"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1619837521059348481/9UeNLFmD_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608784+00:00",
-          "title": "Bill Ackman (@BillAckman)",
-          "url": "https://x.com/BillAckman"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @shekar4x",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "openai",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "951631245431074816"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2032298964633137153/GnKee4W7_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608787+00:00",
-          "title": "shekar (@shekar4x)",
-          "url": "https://x.com/shekar4x"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @officialmcafee",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "John was a wealth of wisdom & it would be a travesty to let his words die with him. His account is being maintained to keep his message of freedom alive.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "961445378"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1891564989036756992/DKWS4jQa_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608789+00:00",
-          "title": "John McAfee (@officialmcafee)",
-          "url": "https://x.com/officialmcafee"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @plur_daddy",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Nihilistic speculator",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "963737812767035394"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1850607678935953408/SzdSYTiH_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608792+00:00",
-          "title": "plur daddy (@plur_daddy)",
-          "url": "https://x.com/plur_daddy"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @BlockulaChain",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Agent-first, post-quantum blockchain with 2-second blocks. ML-DSA signatures, .boo names, and programs",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "986870657748090880"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2121229773707890688/FPvmOoIL_normal.jpg"
-          },
-          "timestamp": "2026-12-01T14:20:16.608794+00:00",
-          "title": "Blockula (@BlockulaChain)",
-          "url": "https://x.com/BlockulaChain"
+            "url": "https://pbs.twimg.com/profile_images/2047207716536614912/TwKIF5CK_normal.jpg"
+          },
+          "timestamp": "2026-12-02T11:51:05.100698+00:00",
+          "title": "Laurens De Poorter (@laurensdp)",
+          "url": "https://x.com/laurensdp"
         }
       ]
     },
@@ -20284,10 +18017,12 @@
         "1956706255260549121",
         "1965545045089792000",
         "1965856473084473347",
+        "1968373566816272386",
         "1972225370746228736",
         "1973739553036132352",
         "1977107465167945730",
         "1982737169971363840",
+        "1995710751097659392",
         "1998995260295499777",
         "2013779922611851264",
         "2014235926369894400",

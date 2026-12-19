@@ -6804,6 +6804,7 @@
         "1203061907281924098",
         "1203164063921926145",
         "1203880064523227136",
+        "1204679356422881286",
         "1205686192873848832",
         "1205696717137444865",
         "1206084655843180545",
@@ -7600,6 +7601,7 @@
         "1434825574195859458",
         "1434875695633682435",
         "1434959530304045058",
+        "1435292843820544002",
         "1435384300095016960",
         "1435627910023598084",
         "1435733105554321409",
@@ -7950,6 +7952,7 @@
         "1482787383418499075",
         "1482809819501375500",
         "1482999056532373507",
+        "1483172558413484033",
         "1483395612855119873",
         "1483420953820418048",
         "1483482918764826628",
@@ -8040,6 +8043,7 @@
         "1495925394180087808",
         "1496414947441582081",
         "1496526540703612932",
+        "1496794586278207489",
         "1496826896167981059",
         "1496891009195810823",
         "1496960379703934976",
@@ -8228,6 +8232,7 @@
         "1527105077374111745",
         "1527270456658632706",
         "1527299558463549441",
+        "1527308103322333184",
         "1527491418096140288",
         "1527718603629465600",
         "1528191039692890113",
@@ -9405,6 +9410,7 @@
         "1750747137397399552",
         "1751182004236832768",
         "1751262667355164672",
+        "1751385500970082306",
         "17516503",
         "1751800852342358016",
         "1751810001751183361",
@@ -12245,6 +12251,7 @@
         "42920448",
         "430306392",
         "4309311",
+        "4318604599",
         "43273923",
         "432752273",
         "432829404",
@@ -12935,6 +12942,7 @@
         "955897885559787521",
         "956054284868648961",
         "956330918741987329",
+        "956679953566887938",
         "956821015",
         "956841052563910656",
         "956866803094863873",
@@ -16277,6 +16285,7 @@
         "2126256977529667584",
         "2126422492785016832",
         "2127085219710676993",
+        "2127218502339858433",
         "2127237138718638080",
         "2127819097631043584",
         "2128363620216315904",
@@ -17400,211 +17409,7 @@
         "998179257200164865",
         "998575387067142144"
       ],
-      "pending": [
-        {
-          "author": {
-            "name": "@paigubobi followed @xQc",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "PLAYER OF GAMES - Streamer of streams, player of games\nInquiries: xqc@evolved.gg",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "785651770697523200"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1948335986007474176/diqK-2Jj_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162870+00:00",
-          "title": "xQc (@xQc)",
-          "url": "https://x.com/xQc"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @chadfowler",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "CTO @veniceai, vp @blueyard, author of upcoming book Regenerative Software. prev @wunderlist, @microsoft, @rubycentral, @rubyconf @railsconf",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "790205"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2062246632893095936/_e7kii1V_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162872+00:00",
-          "title": "chad fowler (@chadfowler)",
-          "url": "https://x.com/chadfowler"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @Suhail",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Founder @particle_api, Past: Founder @mixpanel\nPizzatarian, engineer, music maker",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "793023"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1898611158330077184/oCfpUSm-_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162875+00:00",
-          "title": "Suhail (@Suhail)",
-          "url": "https://x.com/Suhail"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @GuillaumeLample",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Cofounder & Chief Scientist https://t.co/hLfvKLldwL (@MistralAI). Working on LLMs. Ex @MetaAI | PhD @Sorbonne_Univ_ | MSc @CarnegieMellon | X11 @Polytechnique",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "806058672619212800"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1204529916026458112/_kcTUp8s_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162877+00:00",
-          "title": "Guillaume Lample @ NeurIPS 2024 (@GuillaumeLample)",
-          "url": "https://x.com/GuillaumeLample"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @PeterRizun",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Building specialized hardware to accelerate cryptocurrency",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "828415180325281792"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/986703543607296000/dY0qwAHx_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162880+00:00",
-          "title": "Peter R. Rizun (@PeterRizun)",
-          "url": "https://x.com/PeterRizun"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @GoogleResearch",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "Impossible? Let\u2019s see. From algorithms to neuroscience to AI, Google Research strives to progress science, advance society & improve billions of people\u2019s lives.",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "860565621452316672"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/2060445303589961728/NrdAg8dM_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162882+00:00",
-          "title": "Google Research (@GoogleResearch)",
-          "url": "https://x.com/GoogleResearch"
-        },
-        {
-          "author": {
-            "name": "@paigubobi followed @LomahCrypto",
-            "url": "https://x.com/paigubobi"
-          },
-          "color": 1940464,
-          "description": "@thehavencrypto \ufe34@egirl_capital",
-          "fields": [
-            {
-              "inline": true,
-              "name": "Account ID",
-              "value": "995500158417711104"
-            },
-            {
-              "inline": true,
-              "name": "Watching",
-              "value": "@paigubobi (ID 1783469440103026688)"
-            }
-          ],
-          "footer": {
-            "text": "Detected by polling; timestamp is detection time, not follow time."
-          },
-          "thumbnail": {
-            "url": "https://pbs.twimg.com/profile_images/1537185920046096384/a5N-KEkn_normal.jpg"
-          },
-          "timestamp": "2026-12-18T18:22:37.162884+00:00",
-          "title": "Loma (@LomahCrypto)",
-          "url": "https://x.com/LomahCrypto"
-        }
-      ]
+      "pending": []
     },
     "following:1823728342937284608": {
       "ids": [
@@ -17720,6 +17525,7 @@
         "2066882884556746752",
         "2067797729175384064",
         "2069045390536511488",
+        "2069185898961584128",
         "2072360535308533760",
         "2073449886264299520",
         "2074216787894222848",
